@@ -1,0 +1,17 @@
+C:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\bin\Debug\net6.0\EmployeeHierarchy.Infrastructure.deps.json
+C:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\bin\Debug\net6.0\EmployeeHierarchy.Infrastructure.runtimeconfig.json
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\bin\Debug\net6.0\EmployeeHierarchy.Infrastructure.dll
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\bin\Debug\net6.0\EmployeeHierarchy.Infrastructure.pdb
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\bin\Debug\net6.0\EmployeeHierarchy.Core.dll
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\bin\Debug\net6.0\EmployeeHierarchy.Core.pdb
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\EmployeeHierarchy.Infrastructure.csproj.AssemblyReference.cache
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\EmployeeHierarchy.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\EmployeeHierarchy.Infrastructure.AssemblyInfoInputs.cache
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\EmployeeHierarchy.Infrastructure.AssemblyInfo.cs
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\EmployeeHierarchy.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\Employee.F44EB5A8.Up2Date
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\EmployeeHierarchy.Infrastructure.dll
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\refint\EmployeeHierarchy.Infrastructure.dll
+c:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\EmployeeHierarchy.Infrastructure.pdb
+C:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\EmployeeHierarchy.Infrastructure.genruntimeconfig.cache
+C:\Users\Solo_Bereket\Documents\finalllperago\perago\backend\EmployeeHierarchy.Infrastructure\obj\Debug\net6.0\ref\EmployeeHierarchy.Infrastructure.dll
